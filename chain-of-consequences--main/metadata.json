@@ -1,0 +1,6 @@
+{
+  "name": "Chain of Consequences",
+  "description": "An event-driven economic coordination protocol that lets open-source projects make enforceable cross-project commitments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
